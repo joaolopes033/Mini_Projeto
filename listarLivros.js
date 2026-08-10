@@ -4,7 +4,7 @@ export function listarLivros(livros) {
 
     for (let i = 0; i < livros.length; i++) {
 
-        console.log(`Título: ${livros[i].titulo}`);
+        console.log(`Título: ${livros[i].titulo.toUpperCase()}`);
         console.log(`Autor: ${livros[i].autor}`);
         console.log(`Categoria: ${livros[i].categoria}`);
         console.log(`Páginas: ${livros[i].paginas}`);

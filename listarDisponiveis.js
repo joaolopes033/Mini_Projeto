@@ -13,7 +13,7 @@ export function listarDisponiveis() {
     }
 
     for (let i = 0; i < disponiveis.length; i++) {
-        console.log(`Título: ${disponiveis[i].titulo}`);
+        console.log(`Título: ${disponiveis[i].titulo.toUpperCase()}`);
         console.log(`Autor: ${disponiveis[i].autor}`);
         console.log(`Categoria: ${disponiveis[i].categoria}`);
         console.log(`Páginas: ${disponiveis[i].paginas}`);
