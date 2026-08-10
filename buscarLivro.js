@@ -2,7 +2,7 @@ import { dadosLivros } from "./dadosLivros.js";
 
 export function buscarLivro(titulo) {
     const livroEncontrado = dadosLivros.find(function (item) {
-        return item.titulo === titulo; // Está verificando se o título no item salvo na "variável temporária" é igual ao título que o usuário digitou. Se for, retorna true e o find diz então que esse é o objeto que deve ser salvo em livroEncontrado.
+        return item.titulo.toLowerCase() === titulo.toLowerCase(); // Está verificando se o título no item salvo na "variável temporária" é igual ao título que o usuário digitou. Se for, retorna true e o find diz então que esse é o objeto que deve ser salvo em livroEncontrado.
 
         // Quem recebe esse true é o find(), não livroEncontrado.
 
