@@ -2,18 +2,48 @@
 
 ## Sobre o projeto
 
-[COLOQUE AQUI QUAL É O OBJETIVO DESSE PROJETO]
+Sistema de gerenciamento de biblioteca que roda no terminal, desenvolvido em
+JavaScript puro com Node.js. Permite cadastrar e consultar livros, controlar
+a disponibilidade do acervo, realizar empréstimos e devoluções e gerar
+estatísticas sobre os livros cadastrados.
 
 ## Objetivo
 
 Praticar os principais conceitos do Módulo 01:
 
-[COLOQUE AQUI OS CONCEITOS QUE VOCÊ VIU EM PRÁTICA NESSA ATIVIDADE
+- Tipos de dados, variáveis (`const`/`let`)
+- Estruturas condicionais (`if`)
+- Estruturas de repetição (`do...while`, `for`)
+- Funções
+- Arrays e métodos de array (`find`, `filter`)
+- Objetos
 
 ## Como executar
 
-[COLOQUE AQUI AS INSTRUÇÕES PARA EXECUTAR O PROJETO]
+1. Instale as dependências:
+   ```
+   npm install
+   ```
+2. Execute o projeto:
+   ```
+   node index.js
+   ```
+3. Utilize o menu exibido no terminal para navegar entre as opções.
 
 ## Estrutura do projeto
 
-[COLOQUE AQUI COMO FICOU A ESTRUTURA DO SEU PROJETO]
+```
+MiniProjeto/
+├── index.js               # Menu principal do sistema
+├── listarLivros.js         # Lista todos os livros
+├── buscarLivro.js          # Busca livro por título
+├── listarDisponiveis.js    # Lista livros disponíveis
+├── cadastrarLivro.js       # Cadastra um novo livro
+├── realizarEmprestimo.js   # Realiza empréstimo de livro
+├── realizarDevolucao.js    # Realiza devolução de livro
+├── exibirEstatisticas.js   # Exibe estatísticas do acervo
+├── Livro.js                 # Classe Livro
+├── dadosLivros.js           # Dados iniciais dos livros (array)
+├── package.json
+└── README.md
+```
