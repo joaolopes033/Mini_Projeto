@@ -9,7 +9,7 @@ Sistema de gerenciamento de biblioteca que roda no terminal, desenvolvido em Jav
 Neste vídeo é apresentada a execução e o funcionamento do projeto, demonstrando as principais funcionalidades do sistema de gerenciamento da biblioteca.
 
 **Vídeo de apresentação:**
-https://youtu.be/WANUETg3eXk
+https://youtu.be/IOZAYxwavek
 
 ## Objetivo
 
