@@ -1,6 +1,6 @@
 export function listarLivros(livros) {
 
-    console.log("------- Livros -------");
+    console.log("------- LIVROS -------");
 
     for (let i = 0; i < livros.length; i++) {
 
